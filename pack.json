@@ -1,8 +1,8 @@
 {
  "packs": {
   "main": {
-   "url": "https://raw.githubusercontent.com/Vessie2/trappers-pack/main/packs/trappers-fa0e9ea9fe.zip",
-   "sha1": "fa0e9ea9fe8a277006fc193c612ca6a0e1befae0"
+   "url": "https://raw.githubusercontent.com/Vessie2/trappers-pack/main/packs/trappers-7411fdd870.zip",
+   "sha1": "7411fdd870d0f03f277fcc5a17d2446d4e840e91"
   },
   "ultra": {
    "url": "https://raw.githubusercontent.com/Vessie2/trappers-pack/main/packs/sky-ultra-58b26a4f73.zip",
@@ -13,8 +13,8 @@
    "sha1": "2ddbec17c64f6a19654b43367739b56a4ae248ed"
   },
   "world": {
-   "url": "https://raw.githubusercontent.com/Vessie2/trappers-pack/main/packs/world-209e4495a7.zip",
-   "sha1": "209e4495a76fec57ad71534b3ce591f2cf9ccd35"
+   "url": "https://raw.githubusercontent.com/Vessie2/trappers-pack/main/packs/world-e583647dbd.zip",
+   "sha1": "e583647dbd75b06f1aa707f1d7e252f9e633d805"
   }
  }
 }
